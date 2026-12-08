@@ -6,9 +6,9 @@
   "author": "Mayooear<twitter:@mayowaoshin>",
   "type": "module",
   "scripts": {
-    "dev": "node initiate && next dev",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start",
+    "dev": "node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && next build",
+    "start": "node initiate && node initiate && next start",
     "type-check": "tsc --noEmit",
     "lint": "eslint --ignore-path .gitignore \"**/*.+(ts|js|tsx)\"",
     "format": "prettier --ignore-path .gitignore \"**/*.+(ts|js|tsx)\" --write",
